@@ -1,0 +1,828 @@
+Request :-
+curl --request GET \
+	--url 'https://jsearch.p.rapidapi.com/search?query=developer%20jobs%20in%20chicago&page=1&num_pages=1&country=us&date_posted=all' \
+	--header 'Content-Type: application/json' \
+	--header 'x-rapidapi-host: jsearch.p.rapidapi.com' \
+	--header 'x-rapidapi-key: 113104d4c8msh562066ac0ac5effp1f53f7jsn5914a6dd97f5'
+
+
+Response :-
+{
+  "status": "OK",
+  "request_id": "345ac96d-5063-479b-b3a3-6d3d757b3617",
+  "parameters": {
+    "query": "developer jobs in chicago",
+    "page": 1,
+    "num_pages": 1,
+    "date_posted": "all",
+    "country": "us",
+    "language": "en"
+  },
+  "data": [
+    {
+      "job_id": "oWficq7hd5Y7tL90AAAAAA==",
+      "job_title": "Software Developer - Data Infrastructure",
+      "employer_name": "Selby Jennings",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbwdO7qH7fddIUOx_qQoBHHlwYEsk7pT32iqn_&s=0",
+      "employer_website": "https://www.selbyjennings.com",
+      "job_publisher": "LinkedIn",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://www.linkedin.com/jobs/view/software-developer-data-infrastructure-at-selby-jennings-4393571664?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/software-developer-data-infrastructure-at-selby-jennings-4393571664?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "InHerSight",
+          "apply_link": "https://www.inhersight.com/company/akuna-capital/job/ihs/hofgot46?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "About the Role\n\nWe are partnered with a leading global technology‑driven trading firm built on engineering excellence, real time decision making, and a culture of constant improvement. Their teams solve complex, high stakes problems where their infrastructure must be both extraordinarily reliable and endlessly scalable. Engineers here work shoulder to shoulder with traders and researchers, owning systems end‑to‑end and shipping solutions that have immediate, measurable impact. If you want to build at the intersection of distributed systems, low latency technology, and high performance data infrastructure, this is the place.\n• They are hiring Software Developers to design and operate the core data infrastructure that powers their analytics and product systems.\n• You'll architect and own cross‑cutting data components by streaming pipelines, table formats, metadata/control planes, orchestration, and platform reliability.\n\nWhat You'll Do\n• Build and operate scalable streaming, ingestion, batch, and storage systems.\n• Define patterns for schema governance, table formats, replication, and data quality.\n• Lead migrations, backfills, and major data‑platform transformations.\n• Design metadata and lineage systems to improve discoverability and trust.\n• Develop resilient orchestration, CI/CD for data workloads, and generic backfill frameworks.\n• Establish SLAs, create runbooks, and improve operational reliability.\n• Contribute to platform architecture, documentation, and technical direction.\n\nWhat We're Looking For\n• Built or owned production-grade streaming/ingestion platforms.\n• Implemented schema governance and safe evolution workflows.\n• Designed cross-region replication or DR patterns.\n• Led migrations to modern table-format data lakes (Iceberg/Delta/Hudi).\n• Developed robust batch pipelines with idempotency, replay, and backfill support.\n• Built metadata/control-plane systems (catalogs, lineage, certification).\n• Operated large-scale orchestration systems with dependency management.\n• Delivered hybrid on-prem/cloud systems using infrastructure-as-code.\n• Provided architectural leadership, documentation, and mentorship.",
+      "job_is_remote": false,
+      "job_posted_at": "17 hours ago",
+      "job_posted_at_timestamp": 1774965600,
+      "job_posted_at_datetime_utc": "2026-03-31T14:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=oWficq7hd5Y7tL90AAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBCAYVz7CIJws9hGBBcdHCxIi1sfoCThmkZiLuSuWh_Gd7Uu__INf_FdFZeOBnnrjFDjCwMlzFBCrUVDE4esWfJkZVq8hJYMMOpsR6AINyIXcH0eRRKflGIOlWPR4m1l6akooqFZPcjwPz2PyyUFLdgfjvu5StFtNx0G84EWY_TRMfgI19Fb7WgHzf0HFKaYIqAAAAA&shmds=v1_ATWGeeMUcHkPcfLItPM1ryhvGZ46B_wJ4lTPF-YC13Mhbk6fQw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=oWficq7hd5Y7tL90AAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "Built or owned production-grade streaming/ingestion platforms",
+          "Implemented schema governance and safe evolution workflows",
+          "Designed cross-region replication or DR patterns",
+          "Led migrations to modern table-format data lakes (Iceberg/Delta/Hudi)",
+          "Developed robust batch pipelines with idempotency, replay, and backfill support",
+          "Built metadata/control-plane systems (catalogs, lineage, certification)",
+          "Operated large-scale orchestration systems with dependency management",
+          "Delivered hybrid on-prem/cloud systems using infrastructure-as-code",
+          "Provided architectural leadership, documentation, and mentorship"
+        ],
+        "Responsibilities": [
+          "You'll architect and own cross‑cutting data components by streaming pipelines, table formats, metadata/control planes, orchestration, and platform reliability",
+          "Build and operate scalable streaming, ingestion, batch, and storage systems",
+          "Define patterns for schema governance, table formats, replication, and data quality",
+          "Lead migrations, backfills, and major data‑platform transformations",
+          "Design metadata and lineage systems to improve discoverability and trust",
+          "Develop resilient orchestration, CI/CD for data workloads, and generic backfill frameworks",
+          "Establish SLAs, create runbooks, and improve operational reliability",
+          "Contribute to platform architecture, documentation, and technical direction"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "oPQuRCaaVxlVOp05AAAAAA==",
+      "job_title": "Sr. Java Full Stack Developer",
+      "employer_name": "Jobs via Dice",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9CC1NlnLA7sshF1s1dqKvk8U495jsMwImnyPP&s=0",
+      "employer_website": null,
+      "job_publisher": "LinkedIn",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://www.linkedin.com/jobs/view/sr-java-full-stack-developer-at-jobs-via-dice-4392461524?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/sr-java-full-stack-developer-at-jobs-via-dice-4392461524?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "BeBee",
+          "apply_link": "https://bebee.com/us/jobs/sr-java-full-stack-developer-deloitte-chicago--fj-2062026052?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "JobzMall",
+          "apply_link": "https://www.jobzmall.com/infosys/job/sr-java-full-stack-developer-1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        },
+        {
+          "publisher": "WhatJobs",
+          "apply_link": "https://www.whatjobs.com/jobs/sr-java-full-stack-developer/chicago-illinois?id=2571075827&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "Dice is the leading career destination for tech experts at every stage of their careers. Our client, AIT Global, Inc., is seeking the following. Apply via Dice today!\n\nJob Title: Sr. Java Full Stack Developer\n\nLocation: Chicago, IL (3 days onsite)\n\nheavy SQL, springboot, microservices, and angular newer version",
+      "job_is_remote": false,
+      "job_posted_at": "12 hours ago",
+      "job_posted_at_timestamp": 1774983600,
+      "job_posted_at_datetime_utc": "2026-03-31T19:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=oPQuRCaaVxlVOp05AAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCMBAAUFz7CeJws2gioouOFsXi1g8o13AkqTEXcjH0N_xjdXnjaz6L5tBnBR1WhOs7BOgLmie0VClwogxb6HgEIczGAUe4MdtAy7MrJclJa5GgrBQs3ijDL82RRp71xKP8GcRhphSw0LA_7maVol2vfqVA9QitNwQ-wsV5g5Y3cH98ASthsv-UAAAA&shmds=v1_ATWGeeO7y61ZNYCGbNkqW9A7-gwv2gg3jen56G6NCvEPw1dyPg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=oPQuRCaaVxlVOp05AAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "Location: Chicago, IL (3 days onsite)",
+          "heavy SQL, springboot, microservices, and angular newer version"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "iOn6eG-ApSleule3AAAAAA==",
+      "job_title": "Sr Java Full Stack Developer- W2 only (34839)",
+      "employer_name": "Myticas Consulting",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnObng7Xc-TciTkSJp8iEFE0NtsnP0_ua56QzK&s=0",
+      "employer_website": "https://myticas.com",
+      "job_publisher": "LinkedIn",
+      "job_employment_type": "Contractor",
+      "job_employment_types": [
+        "CONTRACTOR"
+      ],
+      "job_apply_link": "https://www.linkedin.com/jobs/view/sr-java-full-stack-developer-w2-only-34839-at-myticas-consulting-4392462832?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/sr-java-full-stack-developer-w2-only-34839-at-myticas-consulting-4392462832?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "RGP Remote Jobs In USA",
+          "apply_link": "https://hiringremotejobs.net/job/1524716?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Black Fly Media",
+          "apply_link": "https://blackflymedia.com/workspread/job/hiring-java-full-stack-developer-remote-looking-for-w2-consultants-at-core-alliance-group-inc-remote-ca910dfdc1b94e0cjktk-YmxhY2tmbH?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Skyi Manas Lake",
+          "apply_link": "https://manaslake.com/jobs/job/sr-java-full-stack-developer-at-ascend-minds-wilmington-oh-MXZQUnYvZnlNdDlRMDhlNUtOMkNtL0lUMEE9PQ==?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "Myticas's direct client is currently seeking a Senior Java Fullstack Engineer for a contract position (ONLY W2).\n\nLocation: Can work remotely but available to be at office for meeting/client visit (as per business need) at any of below locations;\n• Chicago, IL 60604\n• St. Louis, MO 63102\n• Minneapolis, MN 55401\n• Kansas City, MO 64198\n• Dallas, TX 75201\n• New York, NY 10038\n• San Francisco, CA, 94105\n• Boston, MA 02210\n• Philadelphia, PA 19106\n• Cleveland, OH 44114\n• Richmond, VA 23219\n• Atlanta, GA 30309\n• ONLY W2 Contract\n\nSKILL MATRIX (Required Skills And Level Of Experience)\n• Core Java (v8 to v17+) - Expert level\n• Typescript - Expert level\n• JavaScript (ES2020+) - Expert level\n• Spring Ecosystem (Spring Framework, Spring Security, Spring Integration) - Expert level\n• Spring Boot, Spring Batch - Advanced level\n• Database (SQL, Oracle, PostgreSQL, Performance) - Expert level\n• JMS, Messaging Middleware (IBM MQ or ActiveMQ preferred), Spring JMS - Expert level\n• Web Components/Custom Elements - Advanced level\n• UI Design System Architecture (Framework-Agnostic) - Advanced level\n• Reusable UI Component Architecture - Advanced level\n• Accessibility (WCAG 2.1 AA) - Experienced\n• Angular - Experienced\n• Secure Coding and Application Security - Expert level\n• Unit, Integration, and Functional Testing / Test Automation - Expert level\n• Communication Skills - Advanced\n• REST, Microservices, JSON - Advanced\n• AWS / Cloud Technologies - Nice to have\n\nDescription\n• Full-stack engineer with experience designing, developing, and implementing highly secure web-based applications to support business requirements, including enterprise-grade front-end (JavaScript) and backend (Java) components.\n• Follows approved lifecycle methodologies, creates design documents, and performs coding and testing.\n• Upholds secure coding standards and practices. Demonstrates deep understanding of browser rendering and the DOM. Experience designing frontend component APIs with cross-framework compatibility; components must function correctly in Angular today and remain portable as organizational needs evolve.\n• Able to work with limited supervision and applies independent judgment to deliver scalable, maintainable solutions.\n• Engages product teams as a technical partner to drive adoption. Resolves technical issues through debugging, research, and investigation.\n• Has hands-on tech lead or senior contributor experience.\n• Typically requires 8+ years of experience in the relevant technologies.\n\n,",
+      "job_is_remote": true,
+      "job_posted_at": "11 hours ago",
+      "job_posted_at_timestamp": 1774987200,
+      "job_posted_at_datetime_utc": "2026-03-31T20:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=iOn6eG-ApSleule3AAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xWKuw6CMBRA48onOF03NUINaOJjhGgkOjE4ktI0LVp7m95C4If8TnE5wzkn-s6iovJQ8p7DpTMGqsDFGwrZS4NO-hieKaA1Iyyz3SE7riCGEhsgyb3QU4ErojJyftYhODoxRmQSRYGHViQCPwytbHBgL2zoj5o099IZHmSd7rdD4qxaLx7jtHOCHC11JrRWQWsh15NUuIHb_QfWL9VBqQAAAA&shmds=v1_ATWGeeNKFbwoz8DEIqi_CnQSMSG8Hn2it5-8hsfmsBGIR4N86A&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=iOn6eG-ApSleule3AAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "SKILL MATRIX (Required Skills And Level Of Experience)",
+          "Core Java (v8 to v17+) - Expert level",
+          "Typescript - Expert level",
+          "JavaScript (ES2020+) - Expert level",
+          "Spring Ecosystem (Spring Framework, Spring Security, Spring Integration) - Expert level",
+          "Spring Boot, Spring Batch - Advanced level",
+          "Database (SQL, Oracle, PostgreSQL, Performance) - Expert level",
+          "Web Components/Custom Elements - Advanced level",
+          "UI Design System Architecture (Framework-Agnostic) - Advanced level",
+          "Reusable UI Component Architecture - Advanced level",
+          "Accessibility (WCAG 2.1 AA) - Experienced",
+          "Angular - Experienced",
+          "Secure Coding and Application Security - Expert level",
+          "Unit, Integration, and Functional Testing / Test Automation - Expert level",
+          "Communication Skills - Advanced",
+          "REST, Microservices, JSON - Advanced",
+          "AWS / Cloud Technologies - Nice to have",
+          "Full-stack engineer with experience designing, developing, and implementing highly secure web-based applications to support business requirements, including enterprise-grade front-end (JavaScript) and backend (Java) components",
+          "Demonstrates deep understanding of browser rendering and the DOM",
+          "Experience designing frontend component APIs with cross-framework compatibility; components must function correctly in Angular today and remain portable as organizational needs evolve",
+          "Able to work with limited supervision and applies independent judgment to deliver scalable, maintainable solutions",
+          "Typically requires 8+ years of experience in the relevant technologies"
+        ],
+        "Responsibilities": [
+          "Follows approved lifecycle methodologies, creates design documents, and performs coding and testing",
+          "Upholds secure coding standards and practices",
+          "Engages product teams as a technical partner to drive adoption",
+          "Resolves technical issues through debugging, research, and investigation",
+          "Has hands-on tech lead or senior contributor experience"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "aUxpjZGwAgf0g9DZAAAAAA==",
+      "job_title": "Principal Developer - IT",
+      "employer_name": "United Airlines",
+      "employer_logo": null,
+      "employer_website": "https://www.united.com",
+      "job_publisher": "United Airlines Jobs",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://careers.united.com/us/en/job/WHQ00026134/Principal-Developer-IT?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "United Airlines Jobs",
+          "apply_link": "https://careers.united.com/us/en/job/WHQ00026134/Principal-Developer-IT?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Indeed",
+          "apply_link": "https://www.indeed.com/viewjob?jk=9b4178423eac7b94&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "ZipRecruiter",
+          "apply_link": "https://www.ziprecruiter.com/c/United-Airlines/Job/Senior-Developer-IT/-in-Chicago,IL?jid=2d90893ff16a2a54&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        },
+        {
+          "publisher": "JSfirm.com",
+          "apply_link": "https://www.jsfirm.com/Management/Senior+Developer+-+IT/Chicago-Illinois/jobID_1860632?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Ladders",
+          "apply_link": "https://www.theladders.com/job/principal-developer-it-unitedairlinesholdingsinc-chicago-il_86026466?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Teal",
+          "apply_link": "https://www.tealhq.com/job/senior-developer-it_7ea1a85a0514c85e4b9c5521415c2570c0ca3?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Dice",
+          "apply_link": "https://www.dice.com/job-detail/1afd4ce3-e3e3-4410-a220-095b4113089e?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "SimplyHired",
+          "apply_link": "https://www.simplyhired.com/job/99Ll2KzAX7ozjuyGH0_FJ10rZqQ7sgif_o89OFK3nHPW3JEKIt3ZRw?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "Achieving our goals starts with supporting yours. Grow your career, access top-tier health and wellness benefits, build lasting connections with your team and our customers, and travel the world using our extensive route network.\n\nCome join us to create what’s next. Let’s define tomorrow, together.\n\nDescription\n\nExciting opportunity to be a part of a brand-new best-in-class Customer Data & Identity Technology team.\n\nWe are seeking a Principal Developer to help shape the future of our customer data, identity, and media technologies across United Airlines. This is a hands-on, individual contributor role—ideal for a builder who thrives at the intersection of data platforms, identity resolution, privacy, and digital experiences.\n\nAs our Principal Developer, you’ll design and develop high-scale, distributed platforms that power personalized, data-driven engagement using AWS technologies. You’ll roll up your sleeves to code, architect, and integrate solutions that span customer data platforms (CDP), identity graphs, and audience activation—on and off our properties. You’ll bring deep expertise in privacy, universal identities, ID graph, working knowledge of Agentic AI, Vector Embedding and integrating with various digital channels. while shaping solutions that meet enterprise and regulatory standards. You’ve built packaged, reusable software products before—platforms that can be designed once and deployed at scale. You’ll apply this mindset to building cloud-native, AWS-powered systems that support customer-facing and marketing activation use cases. You understand modern DXP architectures, AI/ML solutions, and high-throughput data flows—and you know how to turn them into products that deliver business value.\n\n· Lead and be hands-on across the full software lifecycle—from shaping requirements and technical specs to driving architecture, design, and Agile delivery—powering high-scale, high-reliability customer data and identity platforms that handle millions of customer interactions seamlessly\n\n· Act as technical force multiplier - set direction, define engineering standards, guide architectural strategy, and mentor top talent—while ensuring every line of code drives innovation, scalability, and industry-leading identity solutions. Continuously review and assess legacy processes and systems, identifying opportunities for modernization, process elimination, and efficiency improvements\n\n· Ensure compliance with privacy and data governance standards, balancing innovation with trust\n\n· Create packaged, reusable components that can scale across multiple teams and products and leverage AWS and cloud-native services to optimize scalability, performance, and resilience\n\n· Explore and embed AI/ML models into platforms for smarter identity matching, activation, and customer insights. Proposing and implementing innovative solutions to complex problems\n\n· Experienced with Generative AI, RAG and GraphRAG patterns\n\n· Design models to predict next-best-action, customer behavior, and customer relations by feeding unified CDP data\n\n· Collaborate with cross-functional teams including product teams, business, IT, and data engineering/analytics to drive alignment and achieve business objectives\nQualifications\n\nMinimum Requirements\n\n· Bachelor’s Degree in Information Technology, Software Engineering, Computer Science or related field\n\n· 7 - 10+ years working in an Information technology solutions architect role\n\n· 3 years experience working in customer identity management role\n\n· Deep expertise in Customer Data Platforms (CDP), Identity Resolution, Identity Graphs, Digital Identifiers, and Privacy\n\n· Strong understanding of audience activation, universal identities\n\n· Advanced knowledge of AWS cloud services and relevant technologies for system integration and enhancement.\n\n· Proficiency in relevant programming languages and technologies (Java/Python/.NET)\n\n· Proficiency in modern software engineering Deep expertise in Customer Data Platforms (CDP), Identity Resolution, Identity Graphs, Digital Identifiers, and Privacy\n\n· Advanced knowledge of AWS cloud services and relevant technologies for system integration and enhancement.\n\n· Proficient in understanding Stateful / Stateless model with Batch, Real time and Hybrid approach in Cache – CDP model\n\n· Proficiency in modern software engineering practices, architecture patterns, and integrations\n\n· Hands-on coding expertise across relevant languages, frameworks, and cloud stacks\n\n· Understanding of digital experience platforms and experiencing in integrating data-driven personalization\n\n· Experience designing and scaling solutions on AWS cloud-native products\n\n· Must be legally authorized to work in the U.S. without sponsorship; reliable, punctual attendance required\n\nPreferred\n\n· Master's degree in Computer Science or Software Engineering preferred\n\n· Experience in Airline or similar industry to understand booking, order, loyalty concepts\n\n· Expertise with AWS – Neptune Graph Db, Cloud ETL, Streams and event driven architecture\n\n· Familiarity with AI/ML-driven applications and how they transform customer engagement\n\n· Familiar with Graph query language like gremlin / cypher\n\nThe base pay range for this role is $140,600.00 to $183,108.00.\nThe base salary range/hourly rate listed is dependent on job-related, factors such as experience, education, and skills. This position is also eligible for bonus and/or long-term incentive compensation awards.\n\nYou may be eligible for the following competitive benefits: medical, dental, vision, life, accident & disability, parental leave, employee assistance program, commuter, paid holidays, paid time off, 401(k) and flight privileges.\n\nUnited Airlines is an Equal Opportunity Employer. We recruit, employ, train, compensate, and promote without regard to race, color, religion, national origin, gender identity, sexual orientation, disability, age, veteran status, or any other protected category under applicable law. We provide reasonable accommodations for applicants and employees with disabilities. To request an accommodation, contact JobAccommodations@united.com",
+      "job_is_remote": false,
+      "job_posted_at": "1 day ago",
+      "job_posted_at_timestamp": 1774915200,
+      "job_posted_at_datetime_utc": "2026-03-31T00:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": [
+        "health_insurance",
+        "dental_coverage",
+        "paid_time_off"
+      ],
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=aUxpjZGwAgf0g9DZAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXEsQoCMQwAUFzvExwks2grgotOoiAnDg46H20NbaQmpSlyX-E3q2943WfS2WslDlRchiO-MUvBCkvob7_O4kHR1ZBAGE4iMeN0l1orurVWNZuozTUKJsjLCqOX0T7F679Bk6tYsms4rDer0RSO89mdqeED9lQzMSoQwyFRcFEW0F--ZslfrJEAAAA&shmds=v1_ATWGeePOu4YwCoozheQ-UwHraho-FPyohQ40vz0x5cB8z4v59A&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=aUxpjZGwAgf0g9DZAAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "You understand modern DXP architectures, AI/ML solutions, and high-throughput data flows—and you know how to turn them into products that deliver business value",
+          "Bachelor’s Degree in Information Technology, Software Engineering, Computer Science or related field",
+          "7 - 10+ years working in an Information technology solutions architect role",
+          "3 years experience working in customer identity management role",
+          "Deep expertise in Customer Data Platforms (CDP), Identity Resolution, Identity Graphs, Digital Identifiers, and Privacy",
+          "Strong understanding of audience activation, universal identities",
+          "Advanced knowledge of AWS cloud services and relevant technologies for system integration and enhancement",
+          "Proficiency in relevant programming languages and technologies (Java/Python/.NET)",
+          "Proficiency in modern software engineering Deep expertise in Customer Data Platforms (CDP), Identity Resolution, Identity Graphs, Digital Identifiers, and Privacy",
+          "Advanced knowledge of AWS cloud services and relevant technologies for system integration and enhancement",
+          "Proficient in understanding Stateful / Stateless model with Batch, Real time and Hybrid approach in Cache – CDP model",
+          "Proficiency in modern software engineering practices, architecture patterns, and integrations",
+          "Hands-on coding expertise across relevant languages, frameworks, and cloud stacks",
+          "Understanding of digital experience platforms and experiencing in integrating data-driven personalization",
+          "Experience designing and scaling solutions on AWS cloud-native products",
+          "Must be legally authorized to work in the U.S. without sponsorship; reliable, punctual attendance required"
+        ],
+        "Benefits": [
+          "The base pay range for this role is $140,600.00 to $183,108.00",
+          "The base salary range/hourly rate listed is dependent on job-related, factors such as experience, education, and skills",
+          "This position is also eligible for bonus and/or long-term incentive compensation awards",
+          "You may be eligible for the following competitive benefits: medical, dental, vision, life, accident & disability, parental leave, employee assistance program, commuter, paid holidays, paid time off, 401(k) and flight privileges"
+        ],
+        "Responsibilities": [
+          "As our Principal Developer, you’ll design and develop high-scale, distributed platforms that power personalized, data-driven engagement using AWS technologies",
+          "You’ll roll up your sleeves to code, architect, and integrate solutions that span customer data platforms (CDP), identity graphs, and audience activation—on and off our properties",
+          "You’ll bring deep expertise in privacy, universal identities, ID graph, working knowledge of Agentic AI, Vector Embedding and integrating with various digital channels",
+          "while shaping solutions that meet enterprise and regulatory standards",
+          "You’ve built packaged, reusable software products before—platforms that can be designed once and deployed at scale",
+          "You’ll apply this mindset to building cloud-native, AWS-powered systems that support customer-facing and marketing activation use cases",
+          "Lead and be hands-on across the full software lifecycle—from shaping requirements and technical specs to driving architecture, design, and Agile delivery—powering high-scale, high-reliability customer data and identity platforms that handle millions of customer interactions seamlessly",
+          "Act as technical force multiplier - set direction, define engineering standards, guide architectural strategy, and mentor top talent—while ensuring every line of code drives innovation, scalability, and industry-leading identity solutions",
+          "Continuously review and assess legacy processes and systems, identifying opportunities for modernization, process elimination, and efficiency improvements",
+          "Ensure compliance with privacy and data governance standards, balancing innovation with trust",
+          "Create packaged, reusable components that can scale across multiple teams and products and leverage AWS and cloud-native services to optimize scalability, performance, and resilience",
+          "Explore and embed AI/ML models into platforms for smarter identity matching, activation, and customer insights",
+          "Proposing and implementing innovative solutions to complex problems",
+          "Experienced with Generative AI, RAG and GraphRAG patterns",
+          "Design models to predict next-best-action, customer behavior, and customer relations by feeding unified CDP data",
+          "Collaborate with cross-functional teams including product teams, business, IT, and data engineering/analytics to drive alignment and achieve business objectives"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "neZo-RA3ZXyHuD2UAAAAAA==",
+      "job_title": "Senior C++ Trading Software Developer, Onsite - R",
+      "employer_name": "Jobs via Dice",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9CC1NlnLA7sshF1s1dqKvk8U495jsMwImnyPP&s=0",
+      "employer_website": null,
+      "job_publisher": "LinkedIn",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://www.linkedin.com/jobs/view/senior-c%2B%2B-trading-software-developer-onsite-r-at-jobs-via-dice-4392813104?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/senior-c%2B%2B-trading-software-developer-onsite-r-at-jobs-via-dice-4392813104?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "Dice is the leading career destination for tech experts at every stage of their careers. Our client, Next Step Systems, is seeking the following. Apply via Dice today!\n\nSenior C++ Trading Software Developer, Onsite in Chicago, IL\n\nWe are looking to hire a highly talented Senior C++ Software Developer to join the technology team. This Senior C++ Software Developer position is 100% Onsite and NOT open for Remote.\n\nSenior C++ Trading Software Developer Responsibilities:\n• Work collaboratively with technology and business teams on trading and research platforms.\n• Design and implement high quality software solutions used for algorithmic trading, exchange connectivity, and research.\n• Explore and work with industry leading hardware and software.\n• Work alongside industry experts in the fields of technology and finance.\n• Lead/mentor junior team members.\n• Take ownership of and leading projects from start to finish including design, roll out, and testing.\n• Work on challenging and dynamic problems in a team atmosphere.\n\nSenior C++ Trading Software Developer Qualifications:\n• Bachelor s Degree in Computer Science or an equivalent field.\n• 5+ years of experience in C++ Software Development.\n• Solid programming skills and strong understanding of general programming concepts such as OOP and data structures, and multi-threading.\n• Problem solvers who are driven, self-motivated, and \"outside of the box\" thinkers.\n• Motivated, dependable, and responsible team players.\n• Excellent written and spoken communication skills.\n• Must be willing to take ownership and lead others.\n• Financial Services or Trading industry experience is a plus.\n• Looking for candidates from top tier universities with a strong GPA. PhD in mathematics, statistics, physics or engineering is preferred. Will consider candidates who have a Master's degree along with work experience. Top universities include Massachusetts Institute of Technology/MIT, Carnegie Mellon University, Princeton University, Harvard University, University of California-Berkeley, Stanford University, University of Chicago, California Institute of Technology, University of California, Los Angeles, Columbia University, New York University, University of Michigan, Ann Arbor, Yale University, Cornell University, Brown University, etc.\n\nBenefits include medical insurance, dental insurance, retirement plan, PTO, 401K match, life insurance, tuition reimbursement program, free gym membership, flexible spending account, daily catered lunches plus fully stocked kitchen with snacks, etc.\n\nKeywords: Chicago IL Jobs, Senior C++ Trading Software Developer, C++, Algorithmic Trading, Exchange Connectivity, Multi-threading, Financial industry, Trading Industry, Software Engineer, Architect, Programming, Programmer Analyst, Chicago Recruiters, Information Technology Jobs, IT Jobs, Chicago Recruiting\n\nLooking to hire a Senior C++ Trading Software Developer in Chicago, IL or in other cities? Our IT recruiting agencies and staffing companies can help.\n\nWe help companies that are looking to hire Senior C++ Trading Software Developers for jobs in Chicago, Illinois and in other cities too. Please contact our IT recruiting agencies and IT staffing companies today!",
+      "job_is_remote": false,
+      "job_posted_at": "6 hours ago",
+      "job_posted_at_timestamp": 1775005200,
+      "job_posted_at_datetime_utc": "2026-04-01T01:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": [
+        "dental_coverage",
+        "paid_time_off",
+        "health_insurance"
+      ],
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=neZo-RA3ZXyHuD2UAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXMvwrCMBCAcVz7COJws62NCC46tuAfBMG6lzSe6UnMhVyofSHf0zp83_jLvrPs2KAnjlDlOdyjfpC30PAzfXREqHFAxwFjAVcvlBBWcJs6cweCOpoe2MOB2Tqc7_uUguyUEnGllaQTmdLwW7HHjkf14k7-a6Wf7OB0wnazXY9l8Ha5mEiBgTTUZBDIQ9WT0ZYLOF1-Sx2AiqgAAAA&shmds=v1_ATWGeeNZu8_74lExmdMvHBhRcgcV8JB1vmysOpK25YUXQqKVJQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=neZo-RA3ZXyHuD2UAAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "Senior C++ Trading Software Developer Qualifications:",
+          "Bachelor s Degree in Computer Science or an equivalent field",
+          "5+ years of experience in C++ Software Development",
+          "Solid programming skills and strong understanding of general programming concepts such as OOP and data structures, and multi-threading",
+          "Problem solvers who are driven, self-motivated, and \"outside of the box\" thinkers",
+          "Motivated, dependable, and responsible team players",
+          "Excellent written and spoken communication skills",
+          "Must be willing to take ownership and lead others",
+          "Will consider candidates who have a Master's degree along with work experience"
+        ],
+        "Benefits": [
+          "Benefits include medical insurance, dental insurance, retirement plan, PTO, 401K match, life insurance, tuition reimbursement program, free gym membership, flexible spending account, daily catered lunches plus fully stocked kitchen with snacks, etc"
+        ],
+        "Responsibilities": [
+          "Work collaboratively with technology and business teams on trading and research platforms",
+          "Design and implement high quality software solutions used for algorithmic trading, exchange connectivity, and research",
+          "Explore and work with industry leading hardware and software",
+          "Work alongside industry experts in the fields of technology and finance",
+          "Lead/mentor junior team members",
+          "Take ownership of and leading projects from start to finish including design, roll out, and testing",
+          "Work on challenging and dynamic problems in a team atmosphere"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "Siz94QhM9zAmsqGfAAAAAA==",
+      "job_title": "C++ Engineer – High-Performance Trading Technology : Chicago : $300k+",
+      "employer_name": "Hunter Bond",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxgqf5DgpCX6Ql6O9h7qJZbMNAzeB-yWjfsIfG&s=0",
+      "employer_website": "https://www.hunterbond.com",
+      "job_publisher": "LinkedIn",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://www.linkedin.com/jobs/view/c%2B%2B-engineer-%E2%80%93-high-performance-trading-technology-chicago-%24300k%2B-at-hunter-bond-4395869397?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/c%2B%2B-engineer-%E2%80%93-high-performance-trading-technology-chicago-%24300k%2B-at-hunter-bond-4395869397?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "We’re working with a cutting-edge trading firm that is continuing to invest heavily in its technology platform. They’re looking for a C++ Software Engineer to join a small, highly collaborative team focused on building ultra-low latency systems that directly power trading performance.\n\nThey seek an experienced engineer who will be tasked with:\n• Enhancing and scaling a sophisticated automated trading platform\n• Partnering closely with Traders and Quant Researchers to bring new ideas into production\n• Building robust, high-throughput systems where speed and reliability are critical\n• Contributing to the design of next-generation architecture across the trading stack\n\nTechnical spec:\n• Strong commercial experience with modern C++ in performance-critical environments\n• Solid understanding of Linux at a systems level\n• Experience writing efficient, concurrent code (multi-threading, parallelism, etc.)\n• Familiarity with scripting (Python and/or Bash)\n• Exposure to network programming or real-time data systems\n• Comfortable working in fast-paced environments solving complex technical problems\n• Experience working on latency-sensitive systems (e.g. trading, gaming, telecoms)\n• Knowledge of how software interacts with hardware for performance optimisation\n• Previous exposure to financial markets or exchange connectivity\n\nEnvironment:\n• Direct impact on trading outcomes and business performance\n• Close collaboration with front-office teams\n• Highly technical environment with real engineering challenges\n• Strong compensation and growth potential\n\nIf you’re passionate about building fast, efficient systems and want to work in an environment where engineering excellence is truly valued, feel free to reach out for a confidential chat.",
+      "job_is_remote": false,
+      "job_posted_at": "15 hours ago",
+      "job_posted_at_timestamp": 1774972800,
+      "job_posted_at_datetime_utc": "2026-03-31T16:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=Siz94QhM9zAmsqGfAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_zWOMQ6CMBRA4-oRmP7gJApE44KbxojGwYFZUsq3rZb_SVsT3byDp_E6nkQcXF7e9t7wPRie1nEMG1KGEB18ni8ojNLTI7ozu1aQRCidaAwpKFFqYsvqATmstZFCcW-jeZZdY5jCnmvwKJzUwARbZmUxWuoQOp-nqfc2UT6IYGQiuU2ZsOZ7euHa_1B5LRx2VgSsZovsnnSkxlFxo9BvrZgaMPSPTmB3-AKkmpFFvAAAAA&shmds=v1_ATWGeeNwPhcxkUpk5JIUwPtCpDEA-3OrSGFI36zJnQc6qR2uLw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=Siz94QhM9zAmsqGfAAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "They seek an experienced engineer who will be tasked with:",
+          "Strong commercial experience with modern C++ in performance-critical environments",
+          "Solid understanding of Linux at a systems level",
+          "Experience writing efficient, concurrent code (multi-threading, parallelism, etc.)",
+          "Familiarity with scripting (Python and/or Bash)",
+          "Exposure to network programming or real-time data systems",
+          "Comfortable working in fast-paced environments solving complex technical problems",
+          "Experience working on latency-sensitive systems (e.g. trading, gaming, telecoms)",
+          "Knowledge of how software interacts with hardware for performance optimisation",
+          "Previous exposure to financial markets or exchange connectivity",
+          "Close collaboration with front-office teams",
+          "Highly technical environment with real engineering challenges"
+        ],
+        "Benefits": [
+          "Strong compensation and growth potential"
+        ],
+        "Responsibilities": [
+          "Enhancing and scaling a sophisticated automated trading platform",
+          "Partnering closely with Traders and Quant Researchers to bring new ideas into production",
+          "Building robust, high-throughput systems where speed and reliability are critical",
+          "Contributing to the design of next-generation architecture across the trading stack",
+          "Direct impact on trading outcomes and business performance"
+        ]
+      },
+      "job_onet_soc": "41303100",
+      "job_onet_job_zone": "3"
+    },
+    {
+      "job_id": "m_zU85DfjOv_rQdiAAAAAA==",
+      "job_title": "Full Stack Java Developer 6148245",
+      "employer_name": "Accenture",
+      "employer_logo": null,
+      "employer_website": "https://www.accenture.com",
+      "job_publisher": "Accenture",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://www.accenture.com/us-en/careers/jobdetails?id=14073678_en&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "Accenture",
+          "apply_link": "https://www.accenture.com/us-en/careers/jobdetails?id=14073678_en&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Indeed",
+          "apply_link": "https://www.indeed.com/viewjob?jk=3186041fdd858a12&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "JobDiva",
+          "apply_link": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=ygjdnwl6apzmff6t82vdutfvbydrtq07d9es5jck4la1ce7huuaom4zlm4i0c94q&SearchString&StatesString&source=linkedin.com&id=22673401&compid=-1&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Capgemini Careers",
+          "apply_link": "https://careers.capgemini.com/job/Chicago%2C-IL-Java-Python-Full-Stack-Developer-IL-60290/1378261633/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "ZipRecruiter",
+          "apply_link": "https://www.ziprecruiter.com/c/Kanak-Elite-Services-Inc/Job/Java-Full-Stack-Developer/-in-Chicago,IL?jid=773c9947d8643a93&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        },
+        {
+          "publisher": "Glassdoor",
+          "apply_link": "https://www.glassdoor.com/job-listing/full-stack-java-developer-6148245-accenture-JV_IC1128808_KO0,33_KE34,43.htm?jl=1010031960607&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Dice",
+          "apply_link": "https://www.dice.com/job-detail/b7beff90-7c91-4ec9-8b8d-95d14d3664f8?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "IT Recruiting Firms",
+          "apply_link": "https://www.nextstepsystems.com/job/full-stack-java-developer-interview-now/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        }
+      ],
+      "job_description": "Accenture Flex offers you the flexibility of local fixed-duration project-based work powered by Accenture, a leading global professional services company. Accenture is consistently recognized on FORTUNE's 100 Best Companies to Work For and Diversity Inc's Top 50 Companies For Diversity lists.\n\nAs an Accenture Flex employee, you will apply your skills and experience to help drive business transformation for leading organizations and communities. In addition to delivering innovative solutions for Accenture's clients, you will work with a highly skilled, diverse network of people across Accenture businesses who are using the latest emerging technologies to address today's biggest business challenges.\n\nYou will receive competitive rewards and access to benefits programs and world-class learning resources. Accenture Flex employees work in their local metro area onsite at the project, significantly reducing and/or eliminating the demands to travel.\n\nKey Responsibilities:\n• Master proficiency in Java Full Stack Development.\n• Advanced proficiency in Application Lifecycle Management and expert proficiency in Application Design\n• Experience developing Microservices, using Java/Spring Boot and Kafka, and cloud Deployment using AWS or Azure\n• Proficiency with NoSQL Databases (MongoDB or DynamoDB)\n• Experience with Relation Databases (Oracle, AWS Aurora and CockroachDB)\n• Exposure to Shell Scripting (Python preferred)\n• Pass a fairly rigorous client security clearance (no felonies/convictions, good credit standing, etc) including fingerprinting and a drug test.\n• *This role is 100% onsite in the Chicago area**",
+      "job_is_remote": false,
+      "job_posted_at": null,
+      "job_posted_at_timestamp": null,
+      "job_posted_at_datetime_utc": null,
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=m_zU85DfjOv_rQdiAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXEQQrCMBAAQLz2BeJpz6KNlrYUPYmiWLz5gLJdlqQasyFJS7_hj8U5TPZdZM11tBaeCekNLU4IF57YiucA9b5sirKCLbTSQ2QMZEAc3ES05dXRpOTjQakYba5jwjRQTvJR4riXWb2kj_-6aDCwt5i4K6rdnHun18sTEbs0BobBwdkMhFo2cH_8AE2xjwqUAAAA&shmds=v1_ATWGeePUeotJnX7f-Yo0GC9hADhLLVslHFz62bkCJmM7PUC6JA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=m_zU85DfjOv_rQdiAAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "Advanced proficiency in Application Lifecycle Management and expert proficiency in Application Design",
+          "Experience developing Microservices, using Java/Spring Boot and Kafka, and cloud Deployment using AWS or Azure",
+          "Proficiency with NoSQL Databases (MongoDB or DynamoDB)",
+          "Experience with Relation Databases (Oracle, AWS Aurora and CockroachDB)",
+          "Pass a fairly rigorous client security clearance (no felonies/convictions, good credit standing, etc) including fingerprinting and a drug test"
+        ],
+        "Benefits": [
+          "You will receive competitive rewards and access to benefits programs and world-class learning resources"
+        ],
+        "Responsibilities": [
+          "Master proficiency in Java Full Stack Development",
+          "*This role is 100% onsite in the Chicago area**"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "_3zNGtokKhl3DjZvAAAAAA==",
+      "job_title": "Senior Backend Developer (Java)",
+      "employer_name": "Xoriant Corporation",
+      "employer_logo": null,
+      "employer_website": "https://www.xoriant.com",
+      "job_publisher": "Dice",
+      "job_employment_type": "Contractor",
+      "job_employment_types": [
+        "CONTRACTOR"
+      ],
+      "job_apply_link": "https://www.dice.com/job-detail/2e5c5c4f-9d5a-4114-94e9-3e868bd48899?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "Dice",
+          "apply_link": "https://www.dice.com/job-detail/2e5c5c4f-9d5a-4114-94e9-3e868bd48899?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        }
+      ],
+      "job_description": "Position Title: Senior Back End Software Engineer\n\nLocation: Denver, Chicago, Southlake or Austin (3 days per week)\n\nDuration: Contract / Fulltime (Fulltime preferred)\n\nWhat you have\n\nImplement stories and collaborate with partners to deliver RESTful APIs, common frameworks, and libraries for data quality, data observability and data transformation that can be used across different applications in Wealth Management Engineering by designing, developing, testing, and support. Implement and recommend software development best practices as a go-to development partner for the scrum team members. Build the services and features required for each assigned story including the skills and tools below.\n\nRequired qualifications:\n• BA/BS degree in Computer Science or equivalent.\n• 8+ years of hands-on java back-end software development experience.\n• Strong experience developing RESTful APIs with Java 17, Spring Boot, Spring Batch and Hibernate.\n• Strong knowledge of object-oriented principals and design patterns.\n• Application development using TDD practices.\n• Experience writing unit, mutation, integration, and end-to-end tests.\n• Understanding of Agile frameworks, including experience participating in a Scrum-based delivery team.\n• Experience with continuous integration and delivery tools, such as Bamboo and GitHub/GitActions.\n• Relational database experience within MSSQL, PostgreSQL or Oracle.\n• Understanding cloud-native enterprise applications deployed in PCF, AWS, Google Cloud Platform or Azure.\n• Experience detecting, troubleshooting, and remediating issues affecting production applications.\n• Proven experience in building high-quality software by enforcing software development best practices, including code reviews, and adherence to coding standards.\n• Exceptional interpersonal skills, including team interaction and communication skills.\n\nPreferred qualifications:\n• Application performance evaluation and tuning skills.\n• Experience in building nonfunctional frameworks or libraries.\n• Experience using messaging queues and streaming technologies, such as Kafka and rMQ.\n• Non-relational DB experience.\n• Wealth Management and/or Financial Services industry experience.\n• Ability to quickly learn & become proficient with new technologies.\n• Spring Cloud",
+      "job_is_remote": false,
+      "job_posted_at": "2 days ago",
+      "job_posted_at_timestamp": 1774828800,
+      "job_posted_at_datetime_utc": "2026-03-30T00:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=_3zNGtokKhl3DjZvAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCMBCAYVz7CE6Hk4omIuigmxXE4ubiVq7xSKIxFy6h9FV8W-vyb99ffSfV_k7Rs8AJzZviE87UU-BEAvMGe1zAGhruIBOKccARLsw20PToSkn5oHXOQdlcsHijDH80R-p40C_u8j9tdiiUAhZqt7vNoFK0y9mDxWMsULMkltGOYx-hdt6g5RVcbz8tuiKbnAAAAA&shmds=v1_ATWGeeNlilm0uEY3orcWWpMAdM5c5hJ-HqGsxAfo96qV0Jlu2w&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=_3zNGtokKhl3DjZvAAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "BA/BS degree in Computer Science or equivalent",
+          "8+ years of hands-on java back-end software development experience",
+          "Strong experience developing RESTful APIs with Java 17, Spring Boot, Spring Batch and Hibernate",
+          "Strong knowledge of object-oriented principals and design patterns",
+          "Application development using TDD practices",
+          "Experience writing unit, mutation, integration, and end-to-end tests",
+          "Understanding of Agile frameworks, including experience participating in a Scrum-based delivery team",
+          "Experience with continuous integration and delivery tools, such as Bamboo and GitHub/GitActions",
+          "Relational database experience within MSSQL, PostgreSQL or Oracle",
+          "Understanding cloud-native enterprise applications deployed in PCF, AWS, Google Cloud Platform or Azure",
+          "Experience detecting, troubleshooting, and remediating issues affecting production applications",
+          "Proven experience in building high-quality software by enforcing software development best practices, including code reviews, and adherence to coding standards",
+          "Exceptional interpersonal skills, including team interaction and communication skills"
+        ],
+        "Benefits": [
+          "Duration: Contract / Fulltime (Fulltime preferred)"
+        ],
+        "Responsibilities": [
+          "Implement stories and collaborate with partners to deliver RESTful APIs, common frameworks, and libraries for data quality, data observability and data transformation that can be used across different applications in Wealth Management Engineering by designing, developing, testing, and support",
+          "Implement and recommend software development best practices as a go-to development partner for the scrum team members",
+          "Build the services and features required for each assigned story including the skills and tools below"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "uwv2ocBDFi1aQmysAAAAAA==",
+      "job_title": "Java Developer Contract",
+      "employer_name": "CyberX Info System",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGt5q0bG6FE4zrBUm-_N8iMcLr8oYAnM0mFguw&s=0",
+      "employer_website": "https://www.cyberx-infosystem.com",
+      "job_publisher": "LinkedIn",
+      "job_employment_type": "Contractor",
+      "job_employment_types": [
+        "CONTRACTOR"
+      ],
+      "job_apply_link": "https://www.linkedin.com/jobs/view/java-developer-contract-at-cyberx-info-system-4393953772?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": false,
+      "apply_options": [
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/java-developer-contract-at-cyberx-info-system-4393953772?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Trabajo.org",
+          "apply_link": "https://us.trabajo.org/job-4112-6ee05fc7681a03b8982987602c3c44f9?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        }
+      ],
+      "job_description": "Java Full Stack Developer\n\nVisa: H4, H1, USC\n\nLocation: Chicago, IL, Wilmington, DE, NYC, Columbus, OH, Tampa, FL\n\n1 - JAVA FSD with Strong AWS and Python - Chicago , IL - (Need very Strong profile and there will be only one round of interview )\n\n2- Java FSD with Strong AWS and Python - Wilmington Delaware\n\n3 - Java FSD with Strong AWS and Python - NYC\n\n4 - Java FSD with Strong AWS , Python and SPARK - Tampa , FL - Columbus , OH - Chicago, Illinois\n\nMandatory Technical Skills (Non-Negotiable):\n• Core Java (Java 8+)\n• Spring & Spring Boot (Microservices)\n• Angular (hands-on, recent versions preferred)\n• Oracle Database\n• Kafka\n• REST APIs\n• Strong SQL / PL SQL\n• End to end Full Stack experience",
+      "job_is_remote": false,
+      "job_posted_at": "9 hours ago",
+      "job_posted_at_timestamp": 1774994400,
+      "job_posted_at_datetime_utc": "2026-03-31T22:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": null,
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=uwv2ocBDFi1aQmysAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCMBAAUFz9BKdzFU1EcNGxgrS4ubiVSziTSpoLuaO0f-Eni2946-9qbTqcEG40UeJCFRrOWtErHKBjB0JYfQTOcGcOiTbXqFrkYq1IMkEUdfDG82g5k-PZftjJv14iVioJlfrT-TibksNu2yyO6gva_GZ4LqI0wpChiYPHwHtoHz9PDEE8kwAAAA&shmds=v1_ATWGeeO4yhTj_zCYeDeDmUPLlOOXPl34flBFaXgk2lu8xJD62A&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=uwv2ocBDFi1aQmysAAAAAA%3D%3D",
+      "job_salary": null,
+      "job_min_salary": null,
+      "job_max_salary": null,
+      "job_salary_period": null,
+      "job_highlights": {
+        "Qualifications": [
+          "1 - JAVA FSD with Strong AWS and Python - Chicago , IL - (Need very Strong profile and there will be only one round of interview )",
+          "2- Java FSD with Strong AWS and Python - Wilmington Delaware",
+          "3 - Java FSD with Strong AWS and Python - NYC",
+          "Core Java (Java 8+)",
+          "Spring & Spring Boot (Microservices)",
+          "Oracle Database",
+          "Kafka",
+          "REST APIs",
+          "Strong SQL / PL SQL",
+          "End to end Full Stack experience"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    },
+    {
+      "job_id": "dj5rA-ldUIRT2e0pAAAAAA==",
+      "job_title": ".NET Developer (Web Apps & APIs) – ERP Integration",
+      "employer_name": "Conexus Food Solutions",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ME6U2YcMMXg6jpE3m8LqoTv45L5-O-_wE6Yd&s=0",
+      "employer_website": "https://www.conexusfood.com",
+      "job_publisher": "Indeed",
+      "job_employment_type": "Full-time",
+      "job_employment_types": [
+        "FULLTIME"
+      ],
+      "job_apply_link": "https://www.indeed.com/viewjob?jk=40fce1d4a589d040&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "job_apply_is_direct": true,
+      "apply_options": [
+        {
+          "publisher": "Indeed",
+          "apply_link": "https://www.indeed.com/viewjob?jk=40fce1d4a589d040&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        },
+        {
+          "publisher": "Conexus Food Solutions",
+          "apply_link": "https://jobs.conexusfood.com/apply/RyooubgpCa/NET-Developer-Web-Apps-APIs-ERP-Integration?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Teal",
+          "apply_link": "https://www.tealhq.com/job/net-developer-web-apps-apis_7ea1a0526ef9657d381ea2ade62e0611c4030?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "LinkedIn",
+          "apply_link": "https://www.linkedin.com/jobs/view/net-developer-web-apps-apis-%E2%80%93-erp-integration-at-conexus-food-solutions-4390062159?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Glassdoor",
+          "apply_link": "https://www.glassdoor.com/job-listing/-net-developer-web-apps-and-apis-%E2%80%93-erp-integration-conexus-food-solutions-JV_IC1128808_KO0,50_KE51,73.htm?jl=1010078283646&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        },
+        {
+          "publisher": "SimplyHired",
+          "apply_link": "https://www.simplyhired.com/job/wCiFnQMj7MJ7hxN8SqWHtwp5MQjFiuGjUEOl7y4z2PF-n21QfCToDg?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Talent.com",
+          "apply_link": "https://www.talent.com/view?id=612465900493545264&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": false
+        },
+        {
+          "publisher": "Recruit.net",
+          "apply_link": "https://www.recruit.net/job/net-developer-web-apps-apis-jobs/0FE76EB1B31598FD?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+          "is_direct": true
+        }
+      ],
+      "job_description": "Position Type\nFull Time\n\nSalary\n70K- 85K\n\nDepartment\nIT\n\nLocation\nOn-site (5 days a week)\n\nSeeking a .NET Developer to design, build, and maintain web applications and APIs that integrate with business systems and internal platforms. The ideal candidate has strong experience with the Microsoft .NET ecosystem and is comfortable developing scalable backend services and modern web applications.\n\nExperience working with ERP systems, particularly Microsoft Dynamics 365 Business Central, is highly preferred. This role will help improve business processes by connecting systems, automating workflows, and building reliable software solutions.\n\nKEY RESPONSIBILITIES\n• Design, develop, and maintain .NET-based web applications and RESTful APIs\n• Build integrations between internal systems and external platforms\n• Develop services that integrate with ERP systems (preferably Microsoft Dynamics Business Central)\n• Write clean, maintainable, and well-documented code\n• Collaborate with business stakeholders to understand requirements and translate them into technical solutions\n• Optimize application performance and scalability\n• Troubleshoot and resolve software issues in development and production environments\n• Participate in code reviews and maintain development best practices\n• Assist with database design, queries, and performance tuning\n\nREQUIRED QUALIFICATIONS\n• Strong experience with C# and .NET / .NET Core\n• Experience building REST APIs and web services\n• Experience developing web applications\n• Familiarity with SQL Server and relational databases\n• Understanding of software architecture, design patterns, and best practices\n• Experience with Git or other version control systems\n• Strong problem-solving skills and attention to detail\n\nPREFERRED QUALIFICATIONS\n• Experience integrating with ERP systems\n• Experience with Microsoft Dynamics 365 Business Central\n• Experience with Azure services or cloud deployments\n• Experience with JavaScript frameworks (React, Angular, or similar)\n• Knowledge of API authentication methods (OAuth, JWT, etc.)\n• Experience with DevOps, CI/CD pipelines\n\nPREFERRED QUALIFICATIONS\n• Medical Insurance – Comprehensive coverage to help you and your family stay healthy.\n• Dental Insurance – Preventive care and treatments to keep your smile bright.\n• Vision Insurance – Coverage for eye exams, glasses, and contacts.\n• Pet Insurance – Help ensure your furry friends are covered for unexpected medical expenses.\n• Life Insurance – Financial protection for your loved ones in the event of the unexpected.\n• 401(k) Plan – Save for your future with access to a retirement savings plan.\n• 401(k) Retirement Plan with Company Match: Save for your future and grow your retirement savings with company contributions.\n\nSponsorship for Employment\n\nConexus Food Solutions is not willing to provide sponsorship for employment visa status (e.g. H-1B visa status). To be considered for permanent employment, applicants must be currently authorized to work in the United States on a full-time basis.\n\nRyooubgpCa",
+      "job_is_remote": false,
+      "job_posted_at": "6 days ago",
+      "job_posted_at_timestamp": 1774483200,
+      "job_posted_at_datetime_utc": "2026-03-26T00:00:00.000Z",
+      "job_location": "Chicago, IL",
+      "job_city": "Chicago",
+      "job_state": "Illinois",
+      "job_country": "US",
+      "job_latitude": 41.88325,
+      "job_longitude": -87.6323879,
+      "job_benefits": [
+        "health_insurance"
+      ],
+      "job_google_link": "https://www.google.com/search?ibp=htl;jobs&q=developer+jobs+in+chicago&htidocid=dj5rA-ldUIRT2e0pAAAAAA%3D%3D&hl=en-US&shndl=37&shmd=H4sIAAAAAAAA_xWNwQoBURhGs_UIVt-GEDNSNqw0hgZJKEvdGX93Rtf9b_NfmqV38CReyZMYm1OnTp3mp9HcBLv4hAU9ybCjEt0zpZg7J-hgvk-kh-_rjfiwR2I96VL5gi2GWHMKIVVmOWpfMWtDrVnuvZNpGIqYQIuv4yzI-B6ypZSr8Map_HGRXJXkjPJ0GU9GVeCs7rejuqoegiXzFUc2j_9KUFhEeZEpzQMk2x_DPp2LtAAAAA&shmds=v1_ATWGeeO_eVphdiW-2lENugn22lOeSHEWGPWLU-Rx9gH1xFVajw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=developer+jobs+in+chicago&htidocid=dj5rA-ldUIRT2e0pAAAAAA%3D%3D",
+      "job_min_salary": 70000,
+      "job_max_salary": 85000,
+      "job_salary_period": "YEAR",
+      "job_highlights": {
+        "Qualifications": [
+          "Seeking a .NET Developer to design, build, and maintain web applications and APIs that integrate with business systems and internal platforms",
+          "The ideal candidate has strong experience with the Microsoft .NET ecosystem and is comfortable developing scalable backend services and modern web applications",
+          "Strong experience with C# and .NET / .NET Core",
+          "Experience building REST APIs and web services",
+          "Experience developing web applications",
+          "Familiarity with SQL Server and relational databases",
+          "Understanding of software architecture, design patterns, and best practices",
+          "Experience with Git or other version control systems",
+          "Strong problem-solving skills and attention to detail",
+          "Conexus Food Solutions is not willing to provide sponsorship for employment visa status (e.g. H-1B visa status)",
+          "To be considered for permanent employment, applicants must be currently authorized to work in the United States on a full-time basis"
+        ],
+        "Benefits": [
+          "70K- 85K",
+          "Medical Insurance – Comprehensive coverage to help you and your family stay healthy",
+          "Dental Insurance – Preventive care and treatments to keep your smile bright",
+          "Vision Insurance – Coverage for eye exams, glasses, and contacts",
+          "Pet Insurance – Help ensure your furry friends are covered for unexpected medical expenses",
+          "Life Insurance – Financial protection for your loved ones in the event of the unexpected",
+          "401(k) Plan – Save for your future with access to a retirement savings plan",
+          "401(k) Retirement Plan with Company Match: Save for your future and grow your retirement savings with company contributions",
+          "Sponsorship for Employment"
+        ],
+        "Responsibilities": [
+          "On-site (5 days a week)",
+          "This role will help improve business processes by connecting systems, automating workflows, and building reliable software solutions",
+          "Design, develop, and maintain .NET-based web applications and RESTful APIs",
+          "Build integrations between internal systems and external platforms",
+          "Develop services that integrate with ERP systems (preferably Microsoft Dynamics Business Central)",
+          "Write clean, maintainable, and well-documented code",
+          "Collaborate with business stakeholders to understand requirements and translate them into technical solutions",
+          "Optimize application performance and scalability",
+          "Troubleshoot and resolve software issues in development and production environments",
+          "Participate in code reviews and maintain development best practices",
+          "Assist with database design, queries, and performance tuning"
+        ]
+      },
+      "job_onet_soc": "15113200",
+      "job_onet_job_zone": "4"
+    }
+  ]
+}

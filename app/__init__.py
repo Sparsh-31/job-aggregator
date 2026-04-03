@@ -1,0 +1,1 @@
+"""Job aggregation application package."""
