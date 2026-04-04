@@ -21,3 +21,6 @@ apscheduler>=3.10.0
 
 # Utils
 python-dotenv>=1.0.0
+
+# Optional scripts (Telegram user session export)
+telethon>=1.36.0

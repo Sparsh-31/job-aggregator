@@ -16,6 +16,11 @@ class CompanyCreate(BaseModel):
     )
     config: dict[str, Any] | None = None
     is_active: bool = True
+    schedule_scrape: bool = True
+    visible_in_directory: bool | None = Field(
+        default=None,
+        description="If null, false for fresherjoblist_wp (feed source), else true",
+    )
 
     @field_validator("scraper_type")
     @classmethod
@@ -46,5 +51,27 @@ class CompanyRead(BaseModel):
     scraper_type: str
     config: dict[str, Any] | None
     is_active: bool
+    schedule_scrape: bool
+    visible_in_directory: bool
     created_at: datetime
     updated_at: datetime
+
+
+class CompanyUpdate(BaseModel):
+    """Partial update for admin."""
+
+    is_active: bool | None = None
+    schedule_scrape: bool | None = None
+    visible_in_directory: bool | None = None
+
+
+class CompanyPublicRead(BaseModel):
+    """Public company detail (no config; active companies only)."""
+
+    model_config = {"from_attributes": True}
+
+    id: int
+    name: str
+    career_url: str
+    scraper_type: str
+    created_at: datetime

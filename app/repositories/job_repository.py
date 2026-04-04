@@ -146,6 +146,7 @@ class JobRepository:
         *,
         location: str | None,
         company: str | None,
+        company_id: int | None,
         q: str | None,
         min_exp: int | None,
         max_exp: int | None,
@@ -153,9 +154,23 @@ class JobRepository:
     ) -> int:
         """Count jobs matching list filters."""
 
-        stmt = select(func.count()).select_from(Job).where(Job.is_active.is_(True))
+        from app.models.company import Company
+
+        stmt = (
+            select(func.count())
+            .select_from(Job)
+            .join(Company, Job.company_id == Company.id)
+            .where(Job.is_active.is_(True))
+        )
         stmt = self._apply_filters(
-            stmt, location, company, q, min_exp, max_exp, skills
+            stmt,
+            location,
+            company,
+            company_id,
+            q,
+            min_exp,
+            max_exp,
+            skills,
         )
         result = await self._session.execute(stmt)
         return int(result.scalar_one())
@@ -165,33 +180,46 @@ class JobRepository:
         *,
         location: str | None,
         company: str | None,
+        company_id: int | None,
         q: str | None,
         min_exp: int | None,
         max_exp: int | None,
         skills: list[str] | None,
         page: int,
         limit: int,
-    ) -> list[Job]:
-        """Return a page of jobs, newest first by posted_date then created_at."""
+    ) -> list[tuple[Job, str]]:
+        """Return a page of jobs with company name; newest first by created_at."""
 
-        stmt = select(Job).where(Job.is_active.is_(True))
+        from app.models.company import Company
+
+        stmt = (
+            select(Job, Company.name)
+            .select_from(Job)
+            .join(Company, Job.company_id == Company.id)
+            .where(Job.is_active.is_(True))
+        )
         stmt = self._apply_filters(
-            stmt, location, company, q, min_exp, max_exp, skills
+            stmt,
+            location,
+            company,
+            company_id,
+            q,
+            min_exp,
+            max_exp,
+            skills,
         )
-        stmt = stmt.order_by(
-            Job.posted_date.desc().nulls_last(),
-            Job.created_at.desc(),
-        )
+        stmt = stmt.order_by(Job.created_at.desc())
         offset = (page - 1) * limit
         stmt = stmt.offset(offset).limit(limit)
         result = await self._session.execute(stmt)
-        return list(result.scalars().all())
+        return [(row[0], str(row[1])) for row in result.all()]
 
     def _apply_filters(
         self,
         stmt,
         location: str | None,
         company: str | None,
+        company_id: int | None,
         q: str | None,
         min_exp: int | None,
         max_exp: int | None,
@@ -201,10 +229,10 @@ class JobRepository:
 
         if location:
             stmt = stmt.where(Job.location.ilike(f"%{location}%"))
+        if company_id is not None:
+            stmt = stmt.where(Job.company_id == company_id)
         if company:
-            stmt = stmt.join(Company, Job.company_id == Company.id).where(
-                Company.name.ilike(f"%{company}%")
-            )
+            stmt = stmt.where(Company.name.ilike(f"%{company}%"))
         if q:
             pattern = f"%{q}%"
             stmt = stmt.where(

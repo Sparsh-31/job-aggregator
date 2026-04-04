@@ -11,7 +11,7 @@ from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from apscheduler.triggers.cron import CronTrigger
 from fastapi import FastAPI
 
-from app.api.routers import admin, jobs
+from app.api.routers import admin, companies, jobs
 from app.core.config import get_settings
 from app.scheduler.jobs import run_daily_scrape, run_fresherjoblist_scrape
 
@@ -71,6 +71,7 @@ def create_app() -> FastAPI:
         lifespan=lifespan,
     )
     app.include_router(jobs.router)
+    app.include_router(companies.router)
     app.include_router(admin.router)
 
     @app.get("/health", tags=["health"])

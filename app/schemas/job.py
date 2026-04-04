@@ -39,6 +39,7 @@ class JobListItem(BaseModel):
 
     id: int
     company_id: int
+    company_name: str | None = None
     title: str
     location: str | None
     apply_url: str | None

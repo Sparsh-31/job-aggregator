@@ -254,16 +254,18 @@ class ScraperService:
             career_url=company_url or default_company.career_url,
             scraper_type="api",
             config={"provider": source_provider, "source": "derived_from_feed"},
-            is_active=False,
+            is_active=True,
+            schedule_scrape=False,
+            visible_in_directory=True,
         )
         return company
 
     async def scrape_all_active(self) -> dict:
         """
-        Scrape every active company sequentially, then run global stale deactivation once.
+        Scrape every company that is active and has schedule_scrape=True.
         """
 
-        companies = await self._companies.list_active()
+        companies = await self._companies.list_for_scheduled_scrape()
         results: list[dict] = []
         errors: list[dict] = []
 
@@ -293,17 +295,44 @@ class ScraperService:
         Returns (company, created) where ``created`` is False if a row already existed.
         """
 
+        scraper_type = str(payload["scraper_type"]).lower()
+        schedule_scrape = bool(payload.get("schedule_scrape", True))
+        if "visible_in_directory" in payload and payload["visible_in_directory"] is not None:
+            visible_in_directory = bool(payload["visible_in_directory"])
+        else:
+            visible_in_directory = False if scraper_type == "fresherjoblist_wp" else True
+
         company, created = await self._companies.get_or_create_by_name(
             name=payload["name"],
             career_url=payload["career_url"],
-            scraper_type=payload["scraper_type"],
+            scraper_type=scraper_type,
             config=payload.get("config"),
             is_active=payload.get("is_active", True),
+            schedule_scrape=schedule_scrape,
+            visible_in_directory=visible_in_directory,
         )
         await self._session.commit()
         if created:
             await self._session.refresh(company)
         return company, created
+
+    async def update_company(self, company_id: int, payload: dict) -> Company:
+        """Partial update for admin; unknown keys ignored."""
+
+        company = await self._companies.get_by_id(company_id)
+        if company is None:
+            raise NotFoundError(f"Company {company_id} not found")
+
+        if "is_active" in payload and payload["is_active"] is not None:
+            company.is_active = bool(payload["is_active"])
+        if "schedule_scrape" in payload and payload["schedule_scrape"] is not None:
+            company.schedule_scrape = bool(payload["schedule_scrape"])
+        if "visible_in_directory" in payload and payload["visible_in_directory"] is not None:
+            company.visible_in_directory = bool(payload["visible_in_directory"])
+
+        await self._session.commit()
+        await self._session.refresh(company)
+        return company
 
     def _validate_candidate(
         self,

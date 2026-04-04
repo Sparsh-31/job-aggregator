@@ -15,6 +15,7 @@ async def list_jobs(
     service: JobServiceDep,
     location: str | None = Query(None, description="Filter by location substring"),
     company: str | None = Query(None, description="Filter by company name substring"),
+    company_id: int | None = Query(None, ge=1, description="Filter by company id"),
     q: str | None = Query(None, description="Search title and description"),
     min_exp: int | None = Query(None, ge=0, description="Experience filter lower bound"),
     max_exp: int | None = Query(None, ge=0, description="Experience filter upper bound"),
@@ -25,6 +26,7 @@ async def list_jobs(
     result = await service.list_jobs(
         location=location,
         company=company,
+        company_id=company_id,
         q=q,
         min_exp=min_exp,
         max_exp=max_exp,

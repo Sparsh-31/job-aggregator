@@ -29,6 +29,11 @@ Thumbs.db
 *.env.*
 .env.local
 
+# Telethon user session (login credentials — never commit)
+telethon_user.session
+telethon_user.session-journal
+*.session-journal
+
 # Caches
 .mypy_cache/
 .pytest_cache/

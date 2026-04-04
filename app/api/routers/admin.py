@@ -10,7 +10,7 @@ from app.api.deps import (
 from app.core.exceptions import BadRequestError, NotFoundError
 from app.core.security import require_admin_key
 from app.schemas.aggregate import AggregateRunRequest
-from app.schemas.company import CompanyCreate, CompanyRead
+from app.schemas.company import CompanyCreate, CompanyRead, CompanyUpdate
 
 router = APIRouter(prefix="/admin", tags=["admin"], dependencies=[Depends(require_admin_key)])
 
@@ -26,6 +26,25 @@ async def create_company(
         status.HTTP_201_CREATED if created else status.HTTP_200_OK
     )
     return CompanyRead.model_validate(company)
+
+
+@router.patch("/companies/{company_id}", response_model=CompanyRead)
+async def update_company(
+    company_id: int,
+    body: CompanyUpdate,
+    service: ScraperServiceDep,
+) -> CompanyRead:
+    try:
+        company = await service.update_company(
+            company_id,
+            body.model_dump(exclude_unset=True),
+        )
+        return CompanyRead.model_validate(company)
+    except NotFoundError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=str(exc),
+        ) from exc
 
 
 @router.post("/scrape/{company_id}")

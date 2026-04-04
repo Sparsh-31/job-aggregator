@@ -24,6 +24,7 @@ class JobService:
         *,
         location: str | None,
         company: str | None,
+        company_id: int | None,
         q: str | None,
         min_exp: int | None,
         max_exp: int | None,
@@ -34,6 +35,7 @@ class JobService:
         total = await self._repo.count_filtered(
             location=location,
             company=company,
+            company_id=company_id,
             q=q,
             min_exp=min_exp,
             max_exp=max_exp,
@@ -42,6 +44,7 @@ class JobService:
         rows = await self._repo.list_filtered(
             location=location,
             company=company,
+            company_id=company_id,
             q=q,
             min_exp=min_exp,
             max_exp=max_exp,
@@ -49,5 +52,8 @@ class JobService:
             page=page,
             limit=limit,
         )
-        data = [JobListItem.model_validate(r) for r in rows]
+        data = [
+            JobListItem.model_validate(job).model_copy(update={"company_name": company_name})
+            for job, company_name in rows
+        ]
         return PaginatedResponse(data=data, total=total, page=page, limit=limit)

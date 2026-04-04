@@ -3,7 +3,7 @@
 import re
 
 from sqlalchemy.exc import IntegrityError
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models.company import Company
@@ -45,6 +45,8 @@ class CompanyRepository:
         scraper_type: str,
         config: dict | None,
         is_active: bool,
+        schedule_scrape: bool = True,
+        visible_in_directory: bool = True,
     ) -> tuple[Company, bool]:
         normalized_name = self.normalize_name(name)
         existing = await self.get_by_normalized_name(normalized_name)
@@ -58,6 +60,8 @@ class CompanyRepository:
             scraper_type=scraper_type,
             config=config,
             is_active=is_active,
+            schedule_scrape=schedule_scrape,
+            visible_in_directory=visible_in_directory,
         )
         try:
             async with self._session.begin_nested():
@@ -78,9 +82,64 @@ class CompanyRepository:
         return await self._session.get(Company, company_id)
 
     async def list_active(self) -> list[Company]:
-        """Return all companies flagged for scraping."""
+        """Return all companies flagged is_active (internal / legacy)."""
 
         result = await self._session.execute(
             select(Company).where(Company.is_active.is_(True)).order_by(Company.id)
         )
         return list(result.scalars().all())
+
+    async def list_for_scheduled_scrape(self) -> list[Company]:
+        """Companies eligible for cron batch scrape."""
+
+        result = await self._session.execute(
+            select(Company)
+            .where(Company.is_active.is_(True))
+            .where(Company.schedule_scrape.is_(True))
+            .order_by(Company.id)
+        )
+        return list(result.scalars().all())
+
+    async def count_active_filtered(self, *, q: str | None) -> int:
+        """Count active companies visible in public directory, optional name search."""
+
+        stmt = (
+            select(func.count())
+            .select_from(Company)
+            .where(Company.is_active.is_(True))
+            .where(Company.visible_in_directory.is_(True))
+        )
+        if q:
+            stmt = stmt.where(Company.name.ilike(f"%{q.strip()}%"))
+        result = await self._session.execute(stmt)
+        return int(result.scalar_one())
+
+    async def list_active_paginated(
+        self,
+        *,
+        q: str | None,
+        page: int,
+        limit: int,
+    ) -> list[Company]:
+        """Page of active + visible_in_directory companies."""
+
+        stmt = (
+            select(Company)
+            .where(Company.is_active.is_(True))
+            .where(Company.visible_in_directory.is_(True))
+        )
+        if q:
+            stmt = stmt.where(Company.name.ilike(f"%{q.strip()}%"))
+        stmt = stmt.order_by(Company.created_at.desc())
+        offset = (page - 1) * limit
+        stmt = stmt.offset(offset).limit(limit)
+        result = await self._session.execute(stmt)
+        return list(result.scalars().all())
+
+    async def get_active_by_id(self, company_id: int) -> Company | None:
+        """Return company if active and visible in public directory."""
+
+        row = await self._session.get(Company, company_id)
+        if row is None or not row.is_active:
+            return None
+        return row

@@ -153,6 +153,8 @@ class AggregatorService:
             scraper_type="auto",
             config={"auto_created_by_aggregator": True, "provider": provider},
             is_active=True,
+            schedule_scrape=False,
+            visible_in_directory=True,
         )
         return company, created
 
