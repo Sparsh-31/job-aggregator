@@ -13,6 +13,9 @@ import httpx
 from bs4 import BeautifulSoup
 
 from app.scrapers.base import BaseScraper
+from app.scrapers.fresherjoblist_description_sanitizer import (
+    sanitize_fresherjoblist_raw_description,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -132,6 +135,9 @@ class FresherJobListWPScraper(BaseScraper):
         title = html.unescape(BeautifulSoup(title_html, "html.parser").get_text(" ", strip=True))
         source_url = str(payload.get("link") or "").strip()
         raw_html = str((payload.get("content") or {}).get("rendered") or "")
+        raw_html = sanitize_fresherjoblist_raw_description(
+            raw_html, self._settings.telegram_channel_link
+        )
 
         apply_url = self._extract_apply_url(raw_html, source_url)
         if not apply_url:

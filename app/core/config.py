@@ -2,7 +2,7 @@
 
 from functools import lru_cache
 
-from pydantic import Field
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -45,7 +45,6 @@ class Settings(BaseSettings):
         le=59,
         alias="FRESHERJOBLIST_CRON_MINUTE",
     )
-
     http_timeout_seconds: float = Field(default=30.0, gt=0, alias="HTTP_TIMEOUT_SECONDS")
     scrape_max_retries: int = Field(default=3, ge=1, alias="SCRAPE_MAX_RETRIES")
     scrape_retry_backoff_base: float = Field(
@@ -69,6 +68,10 @@ class Settings(BaseSettings):
 
     telegram_bot_token: str | None = Field(default=None, alias="TELEGRAM_BOT_TOKEN")
     telegram_chat_ids: str | None = Field(default=None, alias="TELEGRAM_CHAT_IDS")
+    telegram_channel_link: str | None = Field(
+        default=None,
+        validation_alias=AliasChoices("TELEGRAM_CHANNEL_LINK", "Telegram_Channle_Link"),
+    )
     telegram_jobs_per_message: int = Field(
         default=5,
         ge=4,

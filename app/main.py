@@ -54,7 +54,7 @@ async def lifespan(app: FastAPI):
         settings.scrape_cron_minute,
     )
     logger.info(
-        "Scheduler started: fresherjoblist scrape at %02d:%02d company_id=%s",
+        "Scheduler started: FresherJobList cron at %02d:%02d (server local time) company_id=%s",
         settings.fresherjoblist_cron_hour,
         settings.fresherjoblist_cron_minute,
         settings.fresherjoblist_company_id,
